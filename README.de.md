@@ -113,3 +113,7 @@ Longshot steht unter der [GNU General Public License, Version 3 oder später](LI
 und der Einbau stehen unter derselben Lizenz. Der vollständige Quelltext liegt im Paket (`Source/source.tar.gz`,
 dazu der unveränderte von Longshot 4.1.0 und die Liste der geänderten Dateien). `libzstd.dll` ist Zstandard
 (BSD-Lizenz, `Mod/Zstandard-License.txt`).
+
+## Weitere Projekte von Saryx22
+
+[NFS HP2 Redrive](https://github.com/Saryx22/NFS-HP2-Redrive) · [SMW Rerun](https://github.com/Saryx22/SMW-Rerun) · [Alle Projekte](https://github.com/Saryx22#readme)
