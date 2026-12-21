@@ -188,3 +188,7 @@ and scripts are not in this package).
 | "Start" does not open a file select with three files | the mod is off in Longshot's list, or `profile.json` does not name it | switch the mod on; for the entry see "What the script does" |
 | Hero/Legend play like Adventurer | parts in the mod folder renamed or moved | put the mod folder in again from the package (run the install once more) |
 | Stutter in the first minutes | shaders are prepared on the first start | wait, or install with `-Shader` |
+
+## Fishing
+
+Large bass and the Hylian loach use the same lure interest settings as small bass in all modes. Weather and lure bonuses still apply. Hook timing and the fight are unchanged.

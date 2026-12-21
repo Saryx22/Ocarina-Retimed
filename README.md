@@ -35,6 +35,8 @@ Chinese).
   without a count.
 - **Three modes**: Adventurer is the game as Nintendo made it. The hearts show the mode: red, pink, blue.
 - **No amiibo and no Zelda Notes.** The inventory has its five bottles in the middle instead.
+- **Easier fishing.** Large bass and the Hylian loach now take an interest in your lure as readily as small bass.
+  Reeling them in is still just as challenging. The sinking lure keeps its advantage.
 - **Sleeping only at home** in Kokiri Forest and in Impa's house.
 - **The Hall of Fallen Foes without the green swirl** above the beds; you still get there through Navi at the bed.
 - **Steady wind**, no random storms (the Lost Woods stay original). Nintendo gives every area its own wind range,

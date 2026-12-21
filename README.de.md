@@ -37,6 +37,8 @@ Die Bilder zeigen die englische Fassung; auf Deutsch heißen die Modi Abenteurer
   Flasche rettet weiterhin ohne Zählung.
 - **Drei Modi**: Abenteurer ist das Spiel, wie Nintendo es gemacht hat. Die Herzen zeigen den Modus: rot, rosa, blau.
 - **Ohne amiibo und Zelda Notes.** Dafür liegen im Inventar fünf Flaschen mittig.
+- **Weniger Warten beim Angeln.** Große Barsche und die Hylia-Grundel lassen sich jetzt so leicht anlocken wie kleine
+  Barsche. Das Einholen bleibt genauso anspruchsvoll wie bisher. Der Sinkköder behält seinen Vorteil.
 - **Schlafen nur zu Hause** im Kokiri-Wald und in Impas Haus.
 - **Der große Monstersaal ohne grünen Wirbel** über den Betten; hinein kommt man weiter über Navi am Bett.
 - **Gleichmäßiger Wind**, kein zufälliger Sturm (die Verlorenen Wälder bleiben original). Nintendo gibt jedem Gebiet
