@@ -1,4 +1,6 @@
-# Ocarina Retimed
+# Ocarina Retimed 1.1
+
+**Longshot 4.2.0** · [Download](https://github.com/Saryx22/Ocarina-Retimed/releases/latest)
 
 [English](README.md) · **Deutsch**
 
