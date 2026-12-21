@@ -5,7 +5,7 @@ Ocarina Retimed by Saryx22 for Longshot 4: the install in one pass.
                                                                   [-Target <folder>] [-Language <en-US|de|fr|...>] [-Shader] [-NoQuestions]
 
 What it does (all of it is also in "Install guide.md", to do by hand):
-  1. checks the package (every file against Package-SHA256.txt), the NUP and the Longshot program (version 4.1 or
+  1. checks the package (file list and Mod/Source hashes against Package-SHA256.txt), the NUP and the Longshot program (version 4.2 or
      newer, with the command from-source)
   2. makes the mod's files from the NUP (Mod\Mod.bbm holds only the mod's changes, no game files; Mod\ModBauen.cs
      applies them to the game's files and checks each one against its checksum)
@@ -35,10 +35,10 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $hier = Split-Path -Parent $MyInvocation.MyCommand.Path
-$commit = '73526462ec8e38f7a9a5abdb7300331e9cf8d5dc'   # Longshot 4.1.0: the state the mod's source code stands on
+$commit = '2843429fdafdd77a169afefc09841704d680a788'   # Longshot 4.2.0: the state the mod's source code stands on
 $marke = '[0400486024DEC000][v131072]'                # game version 2.0.0 in the NUP's name
-$name = '4.1.0-bb'
-$mindest = [version]'4.1'                             # an older build program: not tried with this source code
+$name = '4.2.0-bb'
+$mindest = [version]'4.2'                             # an older build program: not tried with this source code
 
 $titel = 'Ocarina Retimed by Saryx22'
 $fragen = -not $OhneFragen
@@ -191,11 +191,11 @@ if (-not $Longshot) {
     $kandidaten = @($kandidaten | Sort-Object LastWriteTime -Descending)
     if ($kandidaten.Count -gt 0) { $Longshot = $kandidaten[0].FullName }
     elseif ($fragen) {
-        [void][Windows.Forms.MessageBox]::Show("No installed Longshot was found on this PC.`n`nThe mod needs Longshot 4.1 or newer (https://git.magicbean.dev/MagicBeanDev/Longshot/releases). If it is already there, choose its Longshot.exe in the next window.", $titel, 'OK', 'Information')
-        $Longshot = Waehle-Datei 'Please choose the Longshot.exe of Longshot 4.1 or newer' 'Longshot.exe|Longshot.exe'
+        [void][Windows.Forms.MessageBox]::Show("No installed Longshot was found on this PC.`n`nThe mod needs Longshot 4.2 or newer (https://git.magicbean.dev/MagicBeanDev/Longshot/releases). If it is already there, choose its Longshot.exe in the next window.", $titel, 'OK', 'Information')
+        $Longshot = Waehle-Datei 'Please choose the Longshot.exe of Longshot 4.2 or newer' 'Longshot.exe|Longshot.exe'
         if (-not $Longshot) { Sag 'Cancelled: no Longshot chosen.'; exit 1 }
     }
-    else { Halt 'No installed Longshot found. Please name it: -Longshot <path to the Longshot.exe of a version 4.1 or newer>' }
+    else { Halt 'No installed Longshot found. Please name it: -Longshot <path to the Longshot.exe of a version 4.2 or newer>' }
 }
 if (-not (Test-Path -LiteralPath $Longshot -PathType Leaf)) { Halt ('The Longshot program does not exist: ' + $Longshot) }
 $Longshot = (Get-Item -LiteralPath $Longshot).FullName

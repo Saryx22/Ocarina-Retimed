@@ -1,7 +1,7 @@
 # Ocarina Retimed by Saryx22 for Longshot 4 – Install guide
 
 A guide for the person or the AI setting up this mod on a PC. The mod changes *The Legend of Zelda: Ocarina of Time*
-(Switch 2, **game version 2.0.0**) and runs on **Longshot 4** (built and checked on 4.1.0).
+(Switch 2, **game version 2.0.0**) and runs on **Longshot 4** (built and checked on 4.2.0).
 
 **All 16 languages of the game are supported.** The file select, the rules of the modes and the changed sentences
 appear in the language the game runs in: English (US, UK), French (France, Canada), German, Italian, Spanish (Spain,
@@ -13,7 +13,7 @@ takes the language of your Windows; you can change it later in Longshot's menu.
 | From the PC's owner | From this package |
 |---|---|
 | your own NUP of the game, game version 2.0.0 (`[0400486024DEC000][v131072]` in the file name) | everything else |
-| an installed Longshot **4.1.0 or newer** (or just its `Longshot.exe`) | |
+| an installed Longshot **4.2.0 or newer** (or just its `Longshot.exe`) | |
 | internet for the first install (Longshot downloads its build tools) | |
 | about 25 GB of free space (around 20 GB of Longshot's build files under `%LOCALAPPDATA%\Longshot\cache`, 4 GB for the folder `Game`), Windows 10 or 11 | |
 
@@ -29,7 +29,7 @@ install (see "Why it builds").
 
 With Longshot 4 it is not enough to put files into a mod folder. The file select with Navi, the three modes
 (Adventurer, Hero, Legend), the Game Over counter, the louder German voices and more are changes to the program
-itself. So this package holds the **whole source code of Longshot 4.1.0 with our changes**, and Longshot builds a
+itself. So this package holds the **whole source code of Longshot 4.2.0 with our changes**, and Longshot builds a
 Longshot of its own from it on this PC (Longshot 4 can do that by itself: `Longshot.exe from-source`). Finished
 programs are left out on purpose: Longshot builds the game for the processor of each PC.
 
@@ -86,8 +86,8 @@ choice Longshot restarts once and loads the adventure.
 ```text
 [BBMod]::Bauen(<NUP>, Mod\Mod.bbm, Mod\libzstd.dll, <Target>\Install-Temp\Mod)   (from Mod\ModBauen.cs, with Add-Type)
         -> the mod folder, made from the NUP and checked file by file
-<Longshot.exe 4.1+> from-source --archive Source\source.tar.gz --commit 73526462ec8e38f7a9a5abdb7300331e9cf8d5dc
-                 --out <Target> --name 4.1.0-bb --output text
+<Longshot.exe 4.2+> from-source --archive Source\source.tar.gz --commit 2843429fdafdd77a169afefc09841704d680a788
+                 --out <Target> --name 4.2.0-bb --output text
         -> <Target>\Longshot.exe (our Longshot). Delete <Target>\source.json first, or the state counts as built.
 <Target>\Install-Temp\Mod  ->  <Target>\profile\mods\OcarinaRetimed   (robocopy /MIR; long paths), delete the temp folder
 create <Target>\profile\profile.json if it is missing:
@@ -138,22 +138,20 @@ and the mod folder are renewed. With the build files of the first time this take
 
 ## A newer Longshot version
 
-- **As the build program** Longshot 4.1.0 and newer will do (checked with the build program of release 4.1.0): it
-  builds the Longshot **of this package** (state 4.1.0 plus the mod). So the result is always 4.1.0 with the mod,
+- **As the build program** Longshot 4.2.0 and newer will do (checked with the build program of release 4.2.0): it
+  builds the Longshot **of this package** (state 4.2.0 plus the mod). So the result is always 4.2.0 with the mod,
   even when a newer version builds. The install refuses an older build program. If a newer version refuses to build,
-  take 4.1.0 from `https://git.magicbean.dev/MagicBeanDev/Longshot/releases` (download only with the owner's
+  take 4.2.0 from `https://git.magicbean.dev/MagicBeanDev/Longshot/releases` (download only with the owner's
   permission).
 - **Lifting the mod to a newer Longshot version** (to get its novelties): carry our changes over into the new source
-  code. For that the package includes `Source\original-4.1.0.tar.gz` (the unchanged source code we stand on),
+  code. For that the package includes `Source\original-4.2.0.tar.gz` (the unchanged source code we stand on),
   `Source\Changes.txt` (which files are new or changed), `Tools\quellumzug.py` (carries our changes over to the new
   source code and names the places to solve by hand; needs Python) and `Docs (German)\Longshot-4-Umzug.md` (where
   each change sits and why, in German; its section "Update auf 4.1.0" describes the whole procedure with a real
   example). Our places in the source code carry the note `(own)`. `Tools\quellarchiv.py` packs the new archive in the
   form `from-source --archive` wants; `--commit` is then the state of the new version. Afterwards check everything
   under "Checking".
-- In 4.1.0 itself the source code could not be built under Windows (a bug of Longshot's, fixed right after). That fix
-  of Longshot's is already in `source.tar.gz` (note "own: Longshot's own fix … taken ahead"); a newer Longshot
-  version brings it along.
+- The Windows build fix previously backported to 4.1.0 is included upstream in 4.2.0.
 - If a newer version takes over something the mod has too, and the two get in each other's way: rather switch
   Longshot's part off than show something half or twice. When in doubt, ask the owner.
 
@@ -184,7 +182,7 @@ and scripts are not in this package).
 |---|---|---|
 | "files are missing from the package" | unpacked into a long path | unpack into a short folder, for example `C:\Retimed` |
 | "No installed Longshot found" | Longshot is somewhere else (portable version) | name it: `-Longshot <path to Longshot.exe>` |
-| "Longshot 4.1 or newer is needed as the build program" | 4.0.x is still installed | update in the Longshot launcher, or point `-Longshot` at a newer `Longshot.exe` |
+| "Longshot 4.2 or newer is needed as the build program" | an older version is installed | update in the Longshot launcher, or point `-Longshot` at a newer `Longshot.exe` |
 | Building Longshot stops | no internet the first time, too little space, antivirus blocks | read the log `Install-Logs\longshot.log`, fix the cause, start again (it goes on from there) |
 | The game stops with `nup_moved` | the NUP was moved | run the install again with the new place |
 | "Start" does not open a file select with three files | the mod is off in Longshot's list, or `profile.json` does not name it | switch the mod on; for the entry see "What the script does" |
