@@ -110,6 +110,10 @@ installer are under the same license. The complete source code is in the package
 the unchanged source of Longshot 4.1.0 and the list of changed files). `libzstd.dll` is Zstandard (BSD license,
 `Mod/Zstandard-License.txt`).
 
+## More projects by Saryx22
+
+[NFS HP2 Redrive](https://github.com/Saryx22/NFS-HP2-Redrive) · [SMW Rerun](https://github.com/Saryx22/SMW-Rerun) · [All projects](https://github.com/Saryx22#readme)
+
 ## 🗡️ It's dangerous to mod alone!
 
 Even the Hero of Time needs a little help on his journey. If you enjoyed your adventure through Hyrule, consider leaving a few Rupees behind.
