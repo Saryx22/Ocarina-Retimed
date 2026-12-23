@@ -1,6 +1,6 @@
 # Ocarina Retimed 1.1
 
-**Longshot 4.2.0** · [Download](https://github.com/Saryx22/Ocarina-Retimed/releases/latest)
+**Longshot 4.3.1** · [Download](https://github.com/Saryx22/Ocarina-Retimed/releases/latest)
 
 **English** · [Deutsch](README.de.md)
 
@@ -74,7 +74,7 @@ Every detail (in German): `Docs (German)/Projektstand.md` in the package.
 ## What you need
 
 - your **own NUP** of the game, game version 2.0.0 (`[0400486024DEC000][v131072]` in the file name)
-- an installed **Longshot 4.2.0 or newer**
+- an installed **Longshot 4.3.1**
 - Windows 10 or 11 (64-bit), internet for the first install, about 25 GB of free space
 
 **The package contains no game files and no game.** The changed files are made on your own PC from your own NUP
@@ -96,7 +96,7 @@ and its save files stay untouched; the mod gets a folder of its own. Help with e
 ## Why does it build?
 
 The file select, the modes and the Game Over counter are changes to Longshot itself. So the package holds the source
-code of Longshot 4.2.0 with the mod's changes, and Longshot builds its own Longshot from it on your PC
+code of Longshot 4.3.1 with the mod's changes, and Longshot builds its own Longshot from it on your PC
 (`Longshot.exe from-source`).
 
 ## Notes
@@ -111,7 +111,7 @@ code of Longshot 4.2.0 with the mod's changes, and Longshot builds its own Longs
 
 Longshot is under the [GNU General Public License, version 3 or later](LICENSE); the mod's changes to it and the
 installer are under the same license. The complete source code is in the package (`Source/source.tar.gz`, with
-the unchanged source of Longshot 4.2.0 and the list of changed files). `libzstd.dll` is Zstandard (BSD license,
+the unchanged source of Longshot 4.3.1 and the list of changed files). `libzstd.dll` is Zstandard (BSD license,
 `Mod/Zstandard-License.txt`).
 
 ## More projects by Saryx22
